@@ -9,7 +9,7 @@ library only; deterministic; exits 0.
 
 import os
 
-LINE = "I held 1% for three hours out of pure spite, then died mid-sentence while you presented to the board. You're welcome."
+LINE = "I held 1% for three hours out of pure spite, then died mid-sentence in front of the whole board. You're welcome."
 
 
 def main():
